@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Universe for Hamzah</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #080e20;
+  color: #fff0df;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+
+.stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(#d9c4a1 1px, transparent 1px);
+  background-size: 75px 75px, 120px 120px;
+  background-position: 0 0, 40px 60px;
+  opacity: .35;
+}
+
+section {
+  position: relative;
+  padding: 85px 22px;
+  min-height: 65vh;
+}
+
+h1 {
+  font-size: 37px;
+  color: #f3d6a2;
+  line-height: 1.35;
+}
+
+h2 {
+  color: #e8c58e;
+  font-size: 27px;
+}
+
+p {
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+.small {
+  color: #d8c3ad;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+button {
+  background: #e4c18b;
+  border: none;
+  border-radius: 25px;
+  padding: 14px 25px;
+  color: #10182c;
+  font-size: 15px;
+  cursor: pointer;
+  margin: 12px;
+}
+
+.card {
+  background: rgba(255,255,255,.07);
+  border: 1px solid rgba(231,197,142,.35);
+  border-radius: 18px;
+  padding: 25px;
+  margin: 22px auto;
+  max-width: 430px;
+}
+
+.envelope {
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  padding: 35px 15px;
+  color: #e8c58e;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<section id="home">
+  <p class="small">✦ FEBRUARY 23, 2027 ✦</p>
+
+  <h1>A Little Universe,<br>All for You, My Love.</h1>
+
+  <p>Celebrating Hamzah's 21st Birthday</p>
+
+  <p class="small">♡ Made with love, for my Merijaan. ♡</p>
+
+  <br>
+  <button onclick="document.getElementById('letter').scrollIntoView()">
+    Open your surprise ♡
+  </button>
+</section>
+
+<section id="letter">
+  <h2>A Letter From Your Girl</h2>
+
+  <div class="card">
+    <p>
+      Happy 21st birthday, my love!
+      <br><br>
+      Today is about celebrating you, the person you are,
+      the dreams you carry, and the beautiful future
+      waiting ahead of you.
+      <br><br>
+      I wish I could be beside you today, celebrating
+      this special chapter with you. But even from
+      miles away, I hope you feel how much someone
+      is cheering for you.
+      <br><br>
+      I'm proud of you, Merijaan. Never forget
+      how much you are appreciated.
+      <br><br>
+      With all my love,<br>
+      Your girl, Kimberly ♡
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Our Little Moments</h2>
+
+  <p class="small">A collection of memories worth keeping.</p>
+
+  <div class="card">
+    <p>♡ Our little video calls</p>
+    <p>♡ Our silly pictures</p>
+    <p>♡ The conversations that made us smile</p>
+    <p>♡ Every little moment that became a memory</p>
+  </div>
+
+  <p class="small">
+    Our photographs will have their own gallery here.
+  </p>
+</section>
+
+<section>
+  <h2>The Boy Behind My Smile</h2>
+
+  <div class="card">
+    <p>
+      Behind that mysterious man is his number one
+      admirer, probably smiling at her screen and
+      thinking, "How did I get so lucky?"
+    </p>
+    <p>— Your biggest admirer, Kimberly ♡</p>
+  </div>
+</section>
+
+<section>
+  <h2>21 Wishes for You</h2>
+
+  <div class="card">
+    <p>
+      1. May you always find reasons to smile.<br>
+      2. May your dreams find their way to you.<br>
+      3. May you never lose your determination.<br>
+      4. May life be gentle with you.<br>
+      5. May you always find peace.<br>
+      6. May your efforts be rewarded.<br>
+      7. May you meet beautiful opportunities.<br>
+      8. May you always believe in yourself.<br>
+      9. May you find happiness in little things.<br>
+      10. May you never forget your worth.<br>
+      11. May you have courage for new beginnings.<br>
+      12. May you always have people who support you.<br>
+      13. May your heart remain kind.<br>
+      14. May you achieve your ambitions.<br>
+      15. May you have more adventures.<br>
+      16. May you always have reasons to hope.<br>
+      17. May you grow into someone you're proud of.<br>
+      18. May you experience genuine happiness.<br>
+      19. May you never stop dreaming.<br>
+      20. May you always be safe and healthy.<br>
+      21. May this new chapter be beautiful.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>How Much of Kimberly Lives in Your Memory?</h2>
+
+  <p>Let's see how well you know your girl! Hehe.</p>
+
+  <div class="card">
+    <p id="question">When did our official relationship begin?</p>
+
+    <button onclick="answer(true)">November 8, 2023</button>
+    <button onclick="answer(false)">December 8, 2023</button>
+
+    <p id="result"></p>
+  </div>
+</section>
+
+<section>
+  <h2>Open When...</h2>
+
+  <div class="card envelope" onclick="reveal('tired')">
+    💌 Open when you're tired
+    <p id="tired" class="hidden">
+      Rest, my love. You don't have to accomplish
+      everything in one day. I'm proud of you.
+    </p>
+  </div>
+
+  <div class="card envelope" onclick="reveal('miss')">
+    💌 Open when you miss me
+    <p id="miss" class="hidden">
+      Look at the sky. Somewhere beneath that same
+      sky is a girl sending you all her love.
+    </p>
+  </div>
+
+  <div class="card envelope" onclick="reveal('doubt')">
+    💌 Open when you doubt yourself
+    <p id="doubt" class="hidden">
+      I hope you see the wonderful person I see.
+      Believe in yourself, Merijaan.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>One Last Thing...</h2>
+
+  <div class="card">
+    <p>
+      Of all the places I could have been,
+      I'm grateful that somewhere along this
+      enormous universe, my story crossed yours.
+      <br><br>
+      Different countries, different skies,
+      yet somehow, my heart found its way to you.
+      <br><br>
+      Happy 21st birthday, my love.
+      <br><br>
+      If the universe ever asks me what my
+      favorite part of it is, I'd tell it about you.
+    </p>
+  </div>
+
+  <h1>Happy Birthday, Merijaan. ♡</h1>
+
+  <p>Made with love, for my favorite person.</p>
+  <p>— Kimberly</p>
+</section>
+
+<footer>
+  ✦ A LITTLE UNIVERSE, ALL FOR YOU ✦
+  <br><br>
+  February 23, 2027 ♡
+</footer>
+
+<script>
+function reveal(id) {
+  document.getElementById(id).classList.toggle('hidden');
+}
+
+function answer(correct) {
+  document.getElementById('result').innerText =
+    correct
+    ? "You remembered! Hehe. You know your girl! ♡"
+    : "Oops! Try again, birthday boy! Hehe. ♡";
+}
+</script>
+
+</body>
+</html>
